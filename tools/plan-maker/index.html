@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>試験日から逆算｜週間学習計画メーカー（無料・登録不要）</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EXZVKWD4VM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EXZVKWD4VM');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7409654882478423"
+     crossorigin="anonymous"></script>
+<link rel="canonical" href="https://study-type-check.com/tools/plan-maker/">
+<meta property="og:title" content="試験日から逆算｜週間学習計画メーカー（無料・登録不要）">
+<meta property="og:description" content="試験日と教材を入れるだけで、逆算した週間学習計画を自動作成。8割までしか入れない「終わる計画」の考え方で作ります。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://study-type-check.com/tools/plan-maker/">
+<meta name="description" content="試験日・科目・勉強時間を入れるだけで、試験日から逆算した週間学習計画を自動作成。週の使える時間の8割までしか入れない「終わる計画」の考え方で、無理のない計画が作れます。無料・登録不要。">
+<style>
+  :root{ --ink:#263238; --sub:#607d8b; --line:#cfd8dc; --accent:#4f6df5; --accent-soft:#eef1fe; --warn:#b3261e; --warn-soft:#fdecea; --bg:#fafafa; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; }
+  .wrap{ max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1{ font-size:1.5rem; line-height:1.4; margin:8px 0 4px; }
+  .lead{ color:var(--sub); font-size:.95rem; margin:0 0 20px; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:20px; }
+  .card h2{ font-size:1.1rem; margin:0 0 12px; border-left:4px solid var(--accent); padding-left:8px; }
+  label{ font-size:.9rem; font-weight:600; display:block; margin:10px 0 4px; }
+  input,select{ font-size:1rem; padding:8px; border:1px solid var(--line); border-radius:8px; width:100%; background:#fff; }
+  .row{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .row3{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; }
+  @media (max-width:640px){ .row,.row3{ grid-template-columns:1fr; } }
+  .subject{ border:1px dashed var(--line); border-radius:10px; padding:12px; margin-bottom:12px; }
+  .subject-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:4px; }
+  .subject-head strong{ font-size:.95rem; }
+  button{ cursor:pointer; border:none; border-radius:8px; font-size:1rem; }
+  .btn-main{ background:var(--accent); color:#fff; padding:14px 20px; width:100%; font-weight:700; margin-top:8px; }
+  .btn-sub{ background:var(--accent-soft); color:var(--accent); padding:8px 14px; font-size:.9rem; }
+  .btn-ghost{ background:none; color:var(--sub); font-size:.85rem; padding:4px 8px; }
+  .hint{ font-size:.82rem; color:var(--sub); margin-top:4px; }
+  #result{ display:none; }
+  .warn{ background:var(--warn-soft); border:1px solid var(--warn); color:var(--warn); border-radius:10px; padding:12px 16px; margin-bottom:16px; font-size:.92rem; }
+  .ok-note{ background:var(--accent-soft); border-radius:10px; padding:12px 16px; margin-bottom:16px; font-size:.92rem; }
+  table{ width:100%; border-collapse:collapse; font-size:.9rem; margin-bottom:16px; }
+  th,td{ border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }
+  th{ background:var(--accent-soft); }
+  .reserve{ background:#fff8e1; }
+  .actions{ display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; }
+  .actions button{ background:#fff; border:1px solid var(--accent); color:var(--accent); padding:8px 14px; font-size:.9rem; }
+  .cta{ border:2px solid var(--accent); border-radius:12px; padding:16px; margin-top:20px; }
+  .pr{ display:inline-block; font-size:.72rem; border:1px solid var(--sub); color:var(--sub); border-radius:4px; padding:0 6px; margin-bottom:6px; }
+  .cta a{ color:var(--accent); font-weight:700; }
+  .article h2{ font-size:1.15rem; margin:28px 0 8px; }
+  .article h3{ font-size:1rem; margin:16px 0 4px; }
+  .article p{ font-size:.95rem; }
+  details{ border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin-bottom:8px; background:#fff; }
+  summary{ font-weight:600; cursor:pointer; }
+  @media print{
+    .no-print{ display:none !important; }
+    #result{ display:block !important; }
+    body{ background:#fff; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="hint no-print"><a href="/" style="color:var(--accent);">study-type-check.com</a> の無料ツール｜<a href="/articles/planning-for-non-planners.html" style="color:var(--accent);">計画の立て方のコラムはこちら</a></p>
+  <h1>試験日から逆算｜週間学習計画メーカー</h1>
+  <p class="lead">試験日と教材、勉強時間を入れるだけで、週ごとの学習計画を自動で作ります。計画は「週の使える時間の8割までしか入れない」のがルールです。詰め込みすぎた計画は、最初から崩れる計画だからです。</p>
+
+  <form id="planner" class="no-print">
+    <div class="card">
+      <h2>1. 試験日と勉強時間</h2>
+      <div class="row">
+        <div>
+          <label for="examDate">試験日</label>
+          <input type="date" id="examDate" required>
+        </div>
+        <div>
+          <label for="startDate">計画の開始日</label>
+          <input type="date" id="startDate" required>
+        </div>
+      </div>
+      <div class="row3">
+        <div>
+          <label for="weekdayHours">平日の勉強時間（時間）</label>
+          <input type="number" id="weekdayHours" min="0" max="24" step="0.5" value="2" required>
+        </div>
+        <div>
+          <label for="holidayHours">休日の勉強時間（時間）</label>
+          <input type="number" id="holidayHours" min="0" max="24" step="0.5" value="5" required>
+        </div>
+        <div>
+          <label for="restDay">週の休みの日（任意）</label>
+          <select id="restDay">
+            <option value="-1">休みなし</option>
+            <option value="1">月曜日</option>
+            <option value="2">火曜日</option>
+            <option value="3">水曜日</option>
+            <option value="4">木曜日</option>
+            <option value="5">金曜日</option>
+            <option value="6">土曜日</option>
+            <option value="0">日曜日</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>2. 科目と教材</h2>
+      <div id="subjects"></div>
+      <button type="button" class="btn-sub" id="addSubject">＋ 科目を追加</button>
+      <p class="hint">科目は最大6つまで。「1ページあたりの目安時間」を入れると、期間内に終わるかどうかまで判定します（任意）。</p>
+    </div>
+
+    <button type="submit" class="btn-main">計画を作る</button>
+  </form>
+
+  <section id="result">
+    <div class="card">
+      <h2>あなたの週間計画</h2>
+      <div id="verdict"></div>
+      <div id="planTable"></div>
+      <h3 style="font-size:1rem;">直近1週間の日割り</h3>
+      <div id="dailyTable"></div>
+      <div class="actions no-print">
+        <button type="button" id="copyBtn">テキストをコピー</button>
+        <button type="button" id="csvBtn">CSVをダウンロード</button>
+        <button type="button" id="printBtn">印刷する</button>
+      </div>
+
+      <div class="cta no-print" id="ctaBox">
+        <p style="margin:0 0 6px; font-weight:600;">確認させてください。志望校は、総合型選抜・学校推薦型も検討していますか？</p>
+        <label style="font-weight:400;"><input type="radio" name="route" value="yes" style="width:auto;"> はい／検討中</label>
+        <label style="font-weight:400;"><input type="radio" name="route" value="no" style="width:auto;"> いいえ（一般選抜のみ）</label>
+        <div id="hekiCta" style="display:none; margin-top:12px;">
+          <span class="pr">広告・PR</span>
+          <p style="margin:4px 0;">総合型選抜・学校推薦型は、計画の立て方そのものが一般選抜と変わります。出願書類や面接まで含めた進め方に不安がある場合は、専門塾の無料相談で全体像を確認する方法もあります。</p>
+          <!-- TODO: href に もしもアフィリエイトの碧推薦学院テキストリンクのURLを設定する -->
+          <p style="margin:4px 0;"><a id="hekiLink" href="#" target="_blank" rel="sponsored noopener">碧推薦学院の無料相談について見る</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="article">
+    <h2>逆算計画の作り方</h2>
+    <p>計画は、今日から積み上げるのではなく、試験日から逆算して作ります。まず試験日を決め、最後の1〜2週間は新しいことを入れず、総復習と演習だけに空けておきます。残りの週に教材を割り振ると、「いつまでに、どこまで終わっていればよいか」が週ごとに決まります。</p>
+
+    <h2>8割までしか入れない理由</h2>
+    <p>週の使える時間を100%使った計画は、学校行事や体調不良が一度入っただけで崩れます。このツールでは、計画量の上限を使える時間の8割に設定しています。残りの2割は、遅れを取り戻すための予備です。予備のない計画は、計画ではなく願望です。</p>
+
+    <h2>計画が崩れたときの直し方</h2>
+    <p>崩れた週に無理に取り戻そうとせず、まず「終わらせる範囲」を減らしてください。範囲を減らす判断は、試験までの週数が多いうちほど小さな痛みで済みます。週の終わりに予定と実績を見比べ、翌週の量を調整する。この繰り返しが、計画を「終わる計画」に変えます。</p>
+
+    <h2>よくある質問</h2>
+    <details>
+      <summary>残り期間が短くて、警告が出ました。どうすればいいですか？</summary>
+      <p>警告は「今の総量では期間内に終わらない」という計算結果です。教材の優先順位を付け、終わらせる範囲を絞るか、1日の勉強時間を現実的な範囲で増やして、もう一度作り直してみてください。</p>
+    </details>
+    <details>
+      <summary>科目はいくつまで登録できますか？</summary>
+      <p>最大6科目です。それ以上は計画の見通しが悪くなりますので、優先度の高い科目に絞ることをおすすめします。</p>
+    </details>
+    <details>
+      <summary>作った計画は保存されますか？</summary>
+      <p>サーバーには保存されません。テキストコピー、CSVダウンロード、印刷のいずれかで手元に残してください。</p>
+    </details>
+    <details>
+      <summary>定期テストにも使えますか？</summary>
+      <p>使えます。試験日にテスト初日を設定してください。残り3週以下の場合は総復習期間を確保しないため、直前の詰め込みになりすぎないようご注意ください。</p>
+    </details>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var MAX_SUBJECTS = 6;
+  var WEIGHT = { weak: 1.5, normal: 1.0, strong: 0.7 };
+  var subjectsEl = document.getElementById('subjects');
+  var count = 0;
+
+  function todayStr(){
+    var d = new Date();
+    var m = ('0'+(d.getMonth()+1)).slice(-2), day = ('0'+d.getDate()).slice(-2);
+    return d.getFullYear()+'-'+m+'-'+day;
+  }
+  document.getElementById('startDate').value = todayStr();
+
+  function addSubject(){
+    if(count >= MAX_SUBJECTS){ alert('科目は最大'+MAX_SUBJECTS+'つまでです'); return; }
+    count++;
+    var div = document.createElement('div');
+    div.className = 'subject';
+    div.innerHTML =
+      '<div class="subject-head"><strong>科目 ' + count + '</strong>' +
+      '<button type="button" class="btn-ghost remove">削除</button></div>' +
+      '<div class="row">' +
+      '<div><label>科目名</label><input type="text" class="s-name" placeholder="例：数学"></div>' +
+      '<div><label>教材名</label><input type="text" class="s-book" placeholder="例：青チャート"></div></div>' +
+      '<div class="row3">' +
+      '<div><label>教材の総量</label><input type="number" class="s-total" min="1" step="1" placeholder="320"></div>' +
+      '<div><label>単位</label><select class="s-unit"><option value="ページ">ページ</option><option value="問題">問題</option><option value="章">章</option><option value="単元">単元</option></select></div>' +
+      '<div><label>苦手度</label><select class="s-level"><option value="weak">苦手</option><option value="normal" selected>普通</option><option value="strong">得意</option></select></div></div>' +
+      '<div><label>1単位あたりの目安時間（分・任意）</label><input type="number" class="s-min" min="0" step="1" placeholder="例：ページなら 5"></div>';
+    div.querySelector('.remove').addEventListener('click', function(){
+      div.remove(); count--;
+      document.getElementById('addSubject').disabled = false;
+    });
+    subjectsEl.appendChild(div);
+    if(count >= MAX_SUBJECTS){ document.getElementById('addSubject').disabled = true; }
+  }
+  document.getElementById('addSubject').addEventListener('click', addSubject);
+  addSubject(); addSubject();
+
+  function fmtDate(d){
+    return (d.getMonth()+1) + '/' + d.getDate();
+  }
+  function addDays(d, n){ var x = new Date(d); x.setDate(x.getDate()+n); return x; }
+
+  var lastPlan = null;
+
+  document.getElementById('planner').addEventListener('submit', function(e){
+    e.preventDefault();
+    var exam = new Date(document.getElementById('examDate').value);
+    var start = new Date(document.getElementById('startDate').value);
+    if(isNaN(exam) || isNaN(start) || exam <= start){ alert('試験日は開始日より後の日付にしてください'); return; }
+
+    var weekdayH = parseFloat(document.getElementById('weekdayHours').value) || 0;
+    var holidayH = parseFloat(document.getElementById('holidayHours').value) || 0;
+    var restDay = parseInt(document.getElementById('restDay').value, 10);
+
+    // 週の使える時間（開始日が属する週の曜日構成で近似：平日5・休日2から休みの日を引く）
+    var weeklyHours = weekdayH * 5 + holidayH * 2;
+    if(restDay >= 1 && restDay <= 5) weeklyHours -= weekdayH;
+    if(restDay === 0 || restDay === 6) weeklyHours -= holidayH;
+    if(weeklyHours <= 0){ alert('週の勉強時間が0になっています'); return; }
+    var capHours = weeklyHours * 0.8; // 8割ルール
+
+    var totalDays = Math.round((exam - start) / 86400000);
+    var totalWeeks = Math.ceil(totalDays / 7);
+    var reserveWeeks = totalWeeks >= 8 ? 2 : (totalWeeks >= 4 ? 1 : 0);
+    var studyWeeks = totalWeeks - reserveWeeks;
+    if(studyWeeks <= 0){ alert('期間が短すぎます。試験日を確認してください'); return; }
+
+    var subjects = [];
+    var rows = subjectsEl.querySelectorAll('.subject');
+    for(var i = 0; i < rows.length; i++){
+      var r = rows[i];
+      var name = r.querySelector('.s-name').value.trim();
+      var book = r.querySelector('.s-book').value.trim();
+      var total = parseInt(r.querySelector('.s-total').value, 10);
+      if(!name || !total){ continue; }
+      subjects.push({
+        name: name, book: book || name,
+        total: total, unit: r.querySelector('.s-unit').value,
+        level: r.querySelector('.s-level').value,
+        minPer: parseFloat(r.querySelector('.s-min').value) || 0
+      });
+    }
+    if(subjects.length === 0){ alert('科目名と教材の総量を、少なくとも1科目分入れてください'); return; }
+
+    // 時間配分（苦手度ウェイト）
+    var wSum = subjects.reduce(function(s, x){ return s + WEIGHT[x.level]; }, 0);
+    subjects.forEach(function(x){ x.hoursPerWeek = capHours * WEIGHT[x.level] / wSum; });
+
+    // 終了可否の判定（目安時間を入れた科目のみ）
+    var verdictHtml = '';
+    var shortage = 0;
+    subjects.forEach(function(x){
+      x.weeklyQuota = Math.ceil(x.total / studyWeeks);
+      if(x.minPer > 0){
+        var needHours = x.total * x.minPer / 60;
+        var availHours = x.hoursPerWeek * studyWeeks;
+        if(needHours > availHours){
+          var needWeeks = Math.ceil(needHours / x.hoursPerWeek);
+          shortage = Math.max(shortage, needWeeks - studyWeeks);
+        }
+      }
+    });
+    if(shortage > 0){
+      verdictHtml = '<div class="warn">このペースでは、目安時間を入れた科目が終わるまでに約' + shortage + '週間不足します。詰め込むのではなく、終わらせる範囲を絞るか、開始を早めるか、勉強時間を現実的な範囲で増やして作り直してください。</div>';
+    } else {
+      verdictHtml = '<div class="ok-note">残り' + totalWeeks + '週間（うち総復習 ' + reserveWeeks + '週間）で計算しました。計画量は週の使える時間（約' + weeklyHours.toFixed(1) + '時間）の8割＝約' + capHours.toFixed(1) + '時間までを上限にしています。</div>';
+    }
+    document.getElementById('verdict').innerHTML = verdictHtml;
+
+    // 週間計画表
+    var html = '<table><tr><th>週</th><th>期間</th><th>計画</th></tr>';
+    var planRows = [];
+    for(var w = 0; w < totalWeeks; w++){
+      var ws = addDays(start, w * 7), we = addDays(ws, 6); if(we >= exam) we = addDays(exam, -1);
+      var isReserve = w >= studyWeeks;
+      var cell;
+      if(isReserve){
+        cell = '総復習・演習（新しい範囲は入れない）';
+        planRows.push([ (w+1)+'週目', fmtDate(ws)+'〜'+fmtDate(we), cell ]);
+      } else {
+        var parts = subjects.map(function(x){
+          var from = x.weeklyQuota * w + 1;
+          var to = Math.min(x.weeklyQuota * (w + 1), x.total);
+          return x.book + ' ' + from + '〜' + to + x.unit + '（目安 ' + x.hoursPerWeek.toFixed(1) + '時間）';
+        });
+        cell = parts.join('<br>');
+        planRows.push([ (w+1)+'週目', fmtDate(ws)+'〜'+fmtDate(we), parts.join(' / ') ]);
+      }
+      html += '<tr' + (isReserve ? ' class="reserve"' : '') + '><td>' + (w+1) + '週目</td><td>' + fmtDate(ws) + '〜' + fmtDate(we) + '</td><td>' + cell + '</td></tr>';
+    }
+    html += '</table>';
+    document.getElementById('planTable').innerHTML = html;
+
+    // 直近1週間の日割り（時間の比率で初週ノルマを配分）
+    var dayNames = ['日','月','火','水','木','金','土'];
+    var dHtml = '<table><tr><th>日</th>';
+    subjects.forEach(function(x){ dHtml += '<th>' + x.name + '</th>'; });
+    dHtml += '</tr>';
+    var firstWeekSubjects = subjects.map(function(x){
+      var quota = Math.min(x.weeklyQuota, x.total);
+      return { x: x, quota: quota };
+    });
+    var dayWeights = [];
+    var totalWeight = 0;
+    for(var d = 0; d < 7; d++){
+      var date = addDays(start, d);
+      var dow = date.getDay();
+      var h = (dow === 0 || dow === 6) ? holidayH : weekdayH;
+      if(dow === restDay) h = 0;
+      dayWeights.push(h); totalWeight += h;
+    }
+    var assigned = firstWeekSubjects.map(function(){ return 0; });
+    for(var dd = 0; dd < 7; dd++){
+      var ddate = addDays(start, dd);
+      dHtml += '<tr><td>' + fmtDate(ddate) + '（' + dayNames[ddate.getDay()] + '）</td>';
+      firstWeekSubjects.forEach(function(item, idx){
+        var share = totalWeight > 0 ? Math.round(item.quota * dayWeights[dd] / totalWeight) : 0;
+        if(dd === 6) share = item.quota - assigned[idx];
+        if(share < 0) share = 0;
+        if(share > item.quota - assigned[idx]) share = item.quota - assigned[idx];
+        assigned[idx] += share;
+        var from = assigned[idx] - share + 1;
+        dHtml += '<td>' + (share > 0 ? item.x.book + ' ' + from + '〜' + assigned[idx] + item.x.unit : '—') + '</td>';
+      });
+      dHtml += '</tr>';
+    }
+    dHtml += '</table>';
+    document.getElementById('dailyTable').innerHTML = dHtml;
+
+    lastPlan = { rows: planRows, subjects: subjects };
+    if (typeof gtag === 'function') gtag('event', 'plan_generate', { weeks: totalWeeks, subjects: subjects.length });
+    var result = document.getElementById('result');
+    result.style.display = 'block';
+    result.scrollIntoView({ behavior: 'smooth' });
+  });
+
+  document.getElementById('hekiLink').addEventListener('click', function(){ if (typeof gtag === 'function') gtag('event', 'heki_cta_click'); });
+  document.querySelectorAll('input[name="route"]').forEach(function(r){
+    r.addEventListener('change', function(){
+      document.getElementById('hekiCta').style.display =
+        document.querySelector('input[name="route"]:checked').value === 'yes' ? 'block' : 'none';
+    });
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    if(!lastPlan) return;
+    var text = lastPlan.rows.map(function(r){ return r.join('｜'); }).join('\n');
+    navigator.clipboard.writeText(text).then(function(){ alert('計画をコピーしました'); });
+  });
+  document.getElementById('csvBtn').addEventListener('click', function(){
+    if(!lastPlan) return;
+    var csv = '週,期間,計画\n' + lastPlan.rows.map(function(r){
+      return r.map(function(c){ return '"' + String(c).replace(/"/g, '""') + '"'; }).join(',');
+    }).join('\n');
+    var blob = new Blob(['\ufeff' + csv], { type: 'text/csv' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'study-plan.csv';
+    if (typeof gtag === 'function') gtag('event', 'plan_csv_download');
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+  document.getElementById('printBtn').addEventListener('click', function(){ window.print(); });
+})();
+</script>
+</body>
+</html>
