@@ -143,6 +143,12 @@
           <p style="margin:4px 0;"><a id="hekiLink" href="//af.moshimo.com/af/c/click?a_id=5943119&p_id=7730&pc_id=22384&pl_id=98415" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>碧推薦学院の無料受験相談を確認する</a><img src="//i.moshimo.com/af/i/impression?a_id=5943119&p_id=7730&pc_id=22384&pl_id=98415" width="1" height="1" style="border:none;" loading="lazy"></p>
         </div>
       </div>
+
+      <div class="cta no-print" id="owaruBox" style="border-color:#ccc;">
+        <p style="margin:0 0 6px; font-weight:600;">週間計画の「型」を、そのまま使える形で欲しい方へ</p>
+        <p style="margin:4px 0;">このツールの考え方（8割までしか入れない・終わりが見える粒度で書く）を、印刷して手書きするシートと使い方ガイドにまとめたテンプレートを、運営者のnoteで販売しています（980円、無料試用版つき）。</p>
+        <p style="margin:4px 0;"><a id="owaruLink" href="https://note.com/taka_education/n/ne33aee7bb40e" target="_blank" rel="noopener">「終わる計画」週間学習計画テンプレートを見る</a></p>
+      </div>
     </div>
   </section>
 
@@ -357,6 +363,7 @@
   });
 
   document.getElementById('hekiLink').addEventListener('click', function(){ if (typeof gtag === 'function') gtag('event', 'heki_cta_click'); });
+  document.getElementById('owaruLink').addEventListener('click', function(){ if (typeof gtag === 'function') gtag('event', 'owaru_template_click'); });
   document.querySelectorAll('input[name="route"]').forEach(function(r){
     r.addEventListener('change', function(){
       document.getElementById('hekiCta').style.display =
