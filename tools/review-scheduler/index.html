@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>解き直し・暗記間隔スケジューラー｜復習日を30秒で決める（無料・登録不要）</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EXZVKWD4VM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EXZVKWD4VM');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7409654882478423"
+     crossorigin="anonymous"></script>
+<link rel="canonical" href="https://study-type-check.com/tools/review-scheduler/">
+<meta property="og:title" content="解き直し・暗記間隔スケジューラー｜復習日を30秒で決める（無料・登録不要）">
+<meta property="og:description" content="覚えた日と試験日から、翌日・3日後・7日後・14日後の復習日を自動で出します。解き直しと暗記の両方に対応。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://study-type-check.com/tools/review-scheduler/">
+<meta name="description" content="覚えた日と試験日から、翌日・3日後・7日後・14日後の復習日を自動で出します。解き直しと暗記の両方に対応。無料・登録不要。">
+<style>
+  :root{ --ink:#263238; --sub:#607d8b; --line:#cfd8dc; --accent:#4f6df5; --accent-soft:#eef1fe; --warn:#b3261e; --warn-soft:#fdecea; --bg:#fafafa; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; }
+  .wrap{ max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1{ font-size:1.5rem; line-height:1.4; margin:8px 0 4px; }
+  .lead{ color:var(--sub); font-size:.95rem; margin:0 0 20px; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:20px; }
+  .card h2{ font-size:1.1rem; margin:0 0 12px; border-left:4px solid var(--accent); padding-left:8px; }
+  label{ font-size:.9rem; font-weight:600; display:block; margin:10px 0 4px; }
+  input,select{ font-size:1rem; padding:8px; border:1px solid var(--line); border-radius:8px; width:100%; background:#fff; }
+  .row{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .row3{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; }
+  @media (max-width:640px){ .row,.row3{ grid-template-columns:1fr; } }
+  .subject{ border:1px dashed var(--line); border-radius:10px; padding:12px; margin-bottom:12px; }
+  .subject-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:4px; }
+  .subject-head strong{ font-size:.95rem; }
+  button{ cursor:pointer; border:none; border-radius:8px; font-size:1rem; }
+  .btn-main{ background:var(--accent); color:#fff; padding:14px 20px; width:100%; font-weight:700; margin-top:8px; }
+  .btn-sub{ background:var(--accent-soft); color:var(--accent); padding:8px 14px; font-size:.9rem; }
+  .btn-ghost{ background:none; color:var(--sub); font-size:.85rem; padding:4px 8px; }
+  .hint{ font-size:.82rem; color:var(--sub); margin-top:4px; }
+  #result{ display:none; }
+  .warn{ background:var(--warn-soft); border:1px solid var(--warn); color:var(--warn); border-radius:10px; padding:12px 16px; margin-bottom:16px; font-size:.92rem; }
+  .ok-note{ background:var(--accent-soft); border-radius:10px; padding:12px 16px; margin-bottom:16px; font-size:.92rem; }
+  table{ width:100%; border-collapse:collapse; font-size:.9rem; margin-bottom:16px; }
+  th,td{ border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }
+  th{ background:var(--accent-soft); }
+  .reserve{ background:#fff8e1; }
+  .actions{ display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; }
+  .actions button{ background:#fff; border:1px solid var(--accent); color:var(--accent); padding:8px 14px; font-size:.9rem; }
+  .cta{ border:2px solid var(--accent); border-radius:12px; padding:16px; margin-top:20px; }
+  .pr{ display:inline-block; font-size:.72rem; border:1px solid var(--sub); color:var(--sub); border-radius:4px; padding:0 6px; margin-bottom:6px; }
+  .cta a{ color:var(--accent); font-weight:700; }
+  .article h2{ font-size:1.15rem; margin:28px 0 8px; }
+  .article h3{ font-size:1rem; margin:16px 0 4px; }
+  .article p{ font-size:.95rem; }
+  details{ border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin-bottom:8px; background:#fff; }
+  summary{ font-weight:600; cursor:pointer; }
+  @media print{
+    .no-print{ display:none !important; }
+    #result{ display:block !important; }
+    body{ background:#fff; }
+  }
+</style>
+<style>
+  .seg{ display:flex; gap:8px; flex-wrap:wrap; margin:4px 0 8px; }
+  .seg label{ font-weight:400; border:1px solid var(--line); border-radius:999px; padding:8px 16px; margin:0; cursor:pointer; background:#fff; }
+  .seg input{ width:auto; margin-right:6px; }
+  .seg label:has(input:checked){ border-color:var(--accent); background:var(--accent-soft); font-weight:700; }
+  .review-row td:first-child{ text-align:center; width:44px; }
+  .review-row input[type=checkbox]{ width:20px; height:20px; }
+  .review-row.done td{ color:var(--sub); text-decoration:line-through; }
+  .review-row.today{ background:#fff8e1; }
+  .today-badge{ display:inline-block; font-size:.72rem; font-weight:700; color:#7a5a1e; background:#ffe9c2; border-radius:999px; padding:1px 8px; margin-left:8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="hint no-print"><a href="/" style="color:var(--accent);">study-type-check.com</a> の無料ツール｜<a href="/tools/" style="color:var(--accent);">無料ツール一覧</a></p>
+  <h1>解き直し・暗記間隔スケジューラー</h1>
+  <p class="lead">「覚えたはずなのに忘れる」のは、復習の日を決めていないからかもしれません。学んだ日と手応えを入れると、復習日を4回分、具体的な日付で出します。入力はブラウザ内だけで処理し、サーバーへは送りません。</p>
+
+  <form id="scheduler" class="no-print">
+    <div class="card">
+      <h2>入力は4項目だけです</h2>
+      <label>種類</label>
+      <div class="seg">
+        <label><input type="radio" name="kind" value="retry" checked>解き直し（間違えた問題）</label>
+        <label><input type="radio" name="kind" value="memory">暗記（単語・用語）</label>
+      </div>
+      <div class="row">
+        <div>
+          <label for="learnedDate">学んだ日</label>
+          <input type="date" id="learnedDate" required>
+        </div>
+        <div>
+          <label for="examDate">試験日（任意）</label>
+          <input type="date" id="examDate">
+          <p class="hint">入れると、試験以降の回を除いて出します。試験まで7日未満なら間隔を圧縮します。</p>
+        </div>
+      </div>
+      <label>手応え</label>
+      <div class="seg">
+        <label><input type="radio" name="level" value="low">全然できなかった</label>
+        <label><input type="radio" name="level" value="mid" checked>半分くらい</label>
+        <label><input type="radio" name="level" value="high">だいたいできた</label>
+      </div>
+      <button type="submit" class="btn-main">復習日を決める</button>
+    </div>
+  </form>
+
+  <section id="result">
+    <div class="card">
+      <h2>あなたの復習日</h2>
+      <div id="note"></div>
+      <table>
+        <thead><tr><th>済</th><th>回</th><th>復習日</th><th>やること</th></tr></thead>
+        <tbody id="reviewBody"></tbody>
+      </table>
+      <p class="hint">チェックはこの画面だけの印です（保存はしません）。日付を残したい場合は、下のコピーかカレンダー書き出しを使ってください。</p>
+      <div class="actions no-print">
+        <button type="button" id="copyBtn">日付をコピーする</button>
+        <button type="button" id="icsBtn">カレンダーに入れる（.ics）</button>
+      </div>
+
+      <div class="cta no-print">
+        <p style="margin:0 0 6px; font-weight:600;">復習日だけでなく、計画全体を見直したい方へ</p>
+        <p style="margin:4px 0;">試験日から逆算した週間計画は、計画メーカーで自動で作れます。計画の立て方そのものを相談したい場合は、学習計画の個別作成も用意しています。</p>
+        <p style="margin:4px 0;"><a href="/tools/plan-maker/">週間学習計画メーカーを使う</a></p>
+        <p style="margin:4px 0;"><a href="https://coconala.com/services/4298813" target="_blank" rel="noopener" onclick="gtag('event','cta_click',{cta:'coconala_consultation',page:'review_scheduler_result'})">学習計画の個別作成を見る（ココナラ）</a></p>
+        <p style="margin:4px 0;"><a id="owaruLink" href="https://note.com/taka_education/n/ne33aee7bb40e" target="_blank" rel="noopener">「終わる計画」週間学習計画テンプレートを見る</a></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="article">
+    <h2>なぜ翌日・3日後・7日後なのか</h2>
+    <p>覚えた直後は、まだ「見たことがある」だけの状態です。大事なのは、翌日に何も見ずに思い出せるかどうか。翌日に思い出せなかったものは、その場で印を付けて次に回す。この確認を、間隔をあけて繰り返すことで、思い出せる状態が少しずつ長持ちするようになります。このツールでは「翌日・3日後・7日後」を核に、4回目として14日後を足しています。手応えが弱いときは間隔を詰め、だいたいできたときは間隔を広げる形です。あくまで目安ですので、自分の手応えに合わせて前後させてください。</p>
+
+    <h2>解き直しと暗記で変えること</h2>
+    <p>解き直しは「何も見ずに解く」ことが確認になります。解説を読み直すだけでは、解けるかどうかは分かりません。暗記は「意味を隠して思い出す」ことが確認です。単語帳を眺める回数を増やすより、思い出す回数を分けて置くほうが、試験で使える形に近づきます。覚え方そのものに迷う場合は「<a href="/tools/memory-type/">暗記タイプ診断</a>」もあわせてどうぞ。</p>
+
+    <h2>試験が近いときの圧縮の考え方</h2>
+    <p>試験まで7日未満の場合は、間隔を圧縮して最後の回を試験前日に置きます。圧縮した分、1回あたりの量は絞ってください。直前期に新しい範囲を広げるより、印の付いたものだけを回すほうが、得点に変わりやすくなります。試験日以降に落ちる回は表示しませんので、「試験前はここまで」がそのまま見えます。</p>
+
+    <p style="margin-top:20px;"><a href="/tools/" style="color:var(--accent);">← 無料ツール一覧にもどる</a></p>
+  </div>
+
+  <footer style="text-align:center; font-size:12px; color:var(--sub); margin-top:40px;">
+    <a href="/about.html" style="color:var(--sub); margin:0 8px;">運営者情報</a><a href="/privacy.html" style="color:var(--sub); margin:0 8px;">プライバシーポリシー</a><a href="/contact.html" style="color:var(--sub); margin:0 8px;">お問い合わせ</a>
+    <p>© 2026 STUDY TYPE CHECK</p>
+  </footer>
+</div>
+
+<script>
+const INTERVALS = {
+  low:  [1, 2, 4, 7],
+  mid:  [1, 3, 7, 14],
+  high: [2, 5, 10, 21]
+};
+const TODO = {
+  retry: "何も見ずに解く。できなければ印だけ付けて次へ",
+  memory: "意味を隠して思い出す。出なかった語だけ繰り返す"
+};
+const WEEKDAYS = ["日","月","火","水","木","金","土"];
+let currentRows = [];
+
+function parseDate(v) {
+  const [y, m, d] = v.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+function addDays(date, n) {
+  const d = new Date(date);
+  d.setDate(d.getDate() + n);
+  return d;
+}
+function fmt(date) {
+  return date.getFullYear() + "年" + (date.getMonth() + 1) + "月" + date.getDate() + "日（" + WEEKDAYS[date.getDay()] + "）";
+}
+function pad(n) { return String(n).padStart(2, "0"); }
+function icsDate(date) {
+  return date.getFullYear() + pad(date.getMonth() + 1) + pad(date.getDate());
+}
+
+function buildSchedule(learned, exam, level) {
+  const offsets = INTERVALS[level].slice();
+  let compressed = false;
+  let rows = offsets.map((n, i) => ({ round: i + 1, offset: n, date: addDays(learned, n) }));
+  if (exam) {
+    const daysToExam = Math.round((exam - learned) / 86400000);
+    if (daysToExam > 0 && daysToExam < 7) {
+      // 試験まで7日未満：間隔を圧縮し、最後の回は試験前日に置く
+      compressed = true;
+      const last = daysToExam - 1;
+      const scaled = offsets.map(n => Math.max(1, Math.round(n * last / offsets[offsets.length - 1])));
+      scaled[scaled.length - 1] = Math.max(1, last);
+      const uniq = [];
+      scaled.forEach(n => { if (!uniq.includes(n)) uniq.push(n); });
+      rows = uniq.map((n, i) => ({ round: i + 1, offset: n, date: addDays(learned, n) }));
+    }
+    rows = rows.filter(r => r.date < exam);
+  }
+  return { rows, compressed };
+}
+
+document.getElementById("learnedDate").value = (() => {
+  const t = new Date();
+  return t.getFullYear() + "-" + pad(t.getMonth() + 1) + "-" + pad(t.getDate());
+})();
+
+document.getElementById("scheduler").addEventListener("submit", function (e) {
+  e.preventDefault();
+  const kind = document.querySelector('input[name="kind"]:checked').value;
+  const level = document.querySelector('input[name="level"]:checked').value;
+  const learned = parseDate(document.getElementById("learnedDate").value);
+  const examVal = document.getElementById("examDate").value;
+  const exam = examVal ? parseDate(examVal) : null;
+  if (exam && exam <= learned) {
+    alert("試験日は、学んだ日より後の日付にしてください。");
+    return;
+  }
+  const { rows, compressed } = buildSchedule(learned, exam, level);
+  currentRows = rows.map(r => ({ ...r, kind }));
+  if (typeof gtag === "function") gtag("event", "review_schedule_generate", { type: kind, level: level });
+
+  const note = document.getElementById("note");
+  let noteHtml = "";
+  if (compressed) noteHtml += '<div class="warn">試験まで7日未満のため、間隔を圧縮して最後の回を試験前日に置いています。1回あたりの量は絞ってください。</div>';
+  if (exam && rows.length < 4 && !compressed) noteHtml += '<div class="ok-note">試験前はここまでです。試験日以降に落ちる回は表示していません。</div>';
+  if (rows.length === 0) noteHtml += '<div class="warn">試験までに置ける復習日がありません。今日のうちに、印の付いたものだけ確認してください。</div>';
+  note.innerHTML = noteHtml;
+
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const tbody = document.getElementById("reviewBody");
+  tbody.innerHTML = "";
+  rows.forEach(r => {
+    const tr = document.createElement("tr");
+    tr.className = "review-row" + (r.date.getTime() === today.getTime() ? " today" : "");
+    const isToday = r.date.getTime() === today.getTime();
+    tr.innerHTML = "<td><input type=\"checkbox\" aria-label=\"完了\"></td>"
+      + "<td>" + r.round + "回目</td>"
+      + "<td>" + fmt(r.date) + "（" + r.offset + "日後）" + (isToday ? '<span class="today-badge">今日</span>' : "") + "</td>"
+      + "<td>" + TODO[kind] + "</td>";
+    tr.querySelector("input").addEventListener("change", function () {
+      tr.classList.toggle("done", this.checked);
+    });
+    tbody.appendChild(tr);
+  });
+
+  const result = document.getElementById("result");
+  result.style.display = "block";
+  result.scrollIntoView({ behavior: "smooth" });
+});
+
+document.getElementById("copyBtn").addEventListener("click", function () {
+  if (!currentRows.length) return;
+  const kindLabel = currentRows[0].kind === "retry" ? "解き直し" : "暗記";
+  const text = "復習日（" + kindLabel + "）\n" + currentRows.map(r =>
+    r.round + "回目: " + fmt(r.date) + "（" + r.offset + "日後） " + TODO[r.kind]).join("\n");
+  navigator.clipboard.writeText(text).then(() => {
+    if (typeof gtag === "function") gtag("event", "review_schedule_copy");
+    alert("コピーしました。手帳やメモに貼ってください。");
+  });
+});
+
+document.getElementById("icsBtn").addEventListener("click", function () {
+  if (!currentRows.length) return;
+  const kindLabel = currentRows[0].kind === "retry" ? "解き直し" : "暗記";
+  const stamp = icsDate(new Date()) + "T000000";
+  let ics = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//study-type-check.com//review-scheduler//JA\r\n";
+  currentRows.forEach(r => {
+    ics += "BEGIN:VEVENT\r\n"
+      + "UID:review-" + icsDate(r.date) + "-" + r.round + "@study-type-check.com\r\n"
+      + "DTSTAMP:" + stamp + "\r\n"
+      + "DTSTART;VALUE=DATE:" + icsDate(r.date) + "\r\n"
+      + "DTEND;VALUE=DATE:" + icsDate(addDays(r.date, 1)) + "\r\n"
+      + "SUMMARY:復習（" + kindLabel + "・" + r.round + "回目）\r\n"
+      + "DESCRIPTION:" + TODO[r.kind] + "\r\n"
+      + "END:VEVENT\r\n";
+  });
+  ics += "END:VCALENDAR\r\n";
+  const blob = new Blob([ics], { type: "text/calendar" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "review-schedule.ics";
+  a.click();
+  URL.revokeObjectURL(a.href);
+  if (typeof gtag === "function") gtag("event", "review_schedule_ics");
+});
+
+document.getElementById("owaruLink").addEventListener("click", function () {
+  if (typeof gtag === "function") gtag("event", "owaru_template_click");
+});
+</script>
+</body>
+</html>
